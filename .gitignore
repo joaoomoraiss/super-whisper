@@ -1,0 +1,83 @@
+# ---------------------------------------------------------------------------
+# Ambientes virtuais
+# ---------------------------------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+.Python
+
+# ---------------------------------------------------------------------------
+# Bytecode e caches do Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# Build do executável (PyInstaller)
+# ---------------------------------------------------------------------------
+# Artefatos gerados por `build_exe.ps1` — pesam centenas de MB e são
+# reconstruíveis a qualquer momento a partir do código.
+build/
+dist/
+*.manifest
+
+# ATENÇÃO: `super-whisper.spec` é código-fonte (escrito à mão, com a coleta
+# cirúrgica do onnxruntime) e DEVE ser versionado. Só ignoramos specs que o
+# PyInstaller gere automaticamente com outro nome.
+*.spec
+!super-whisper.spec
+
+# ---------------------------------------------------------------------------
+# Saídas da aplicação (áudio gravado, transcrições e modelos)
+# ---------------------------------------------------------------------------
+# Em uso normal isso tudo vai para `Documentos/super-whisper/`, fora do repo.
+# As regras abaixo evitam commitar por acidente arquivos de teste locais.
+# Se algum dia precisar versionar um áudio de fixture, use: git add -f <arquivo>
+models/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.aac
+*.wma
+transcription-[0-9][0-9][0-9]/
+
+# Cache de modelos do Hugging Face, caso alguém aponte HF_HOME para o projeto
+.cache/
+huggingface/
+
+# ---------------------------------------------------------------------------
+# Editores e IDEs
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------------------------------------------------------------------------
+# Sistema operacional
+# ---------------------------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---------------------------------------------------------------------------
+# Diversos
+# ---------------------------------------------------------------------------
+*.log
+.env
+.env.local

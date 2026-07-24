@@ -1,0 +1,17 @@
+# Interface gráfica
+customtkinter>=5.2.0
+
+# Captura de áudio WASAPI (microfone + loopback do desktop) no Windows
+SoundCard>=0.4.3
+
+# Escrita de arquivos WAV
+soundfile>=0.12.1
+
+# Mixagem e cálculo de níveis
+numpy>=1.24
+
+# Transcrição local
+faster-whisper>=1.0.0
+
+# Detecção de RAM
+psutil>=5.9
